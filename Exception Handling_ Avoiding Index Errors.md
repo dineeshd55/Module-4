@@ -11,7 +11,7 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Name: Dineeesh A  
+Name: Dineesh A  
 Reg no: 26015651
 
 ```python

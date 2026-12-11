@@ -10,7 +10,7 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
-Name: Dineeesh A  
+Name: Dineesh A  
 Reg no: 26015651
 
 ```python

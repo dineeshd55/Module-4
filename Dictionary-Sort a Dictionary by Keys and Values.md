@@ -30,7 +30,7 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Name: Dineeesh A  
+Name: Dineesh A  
 Reg no: 26015651
 
 ```python
